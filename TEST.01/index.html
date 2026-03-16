@@ -1,0 +1,155 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Born Out of Curiosity</title>
+
+<link rel="icon" type="image/png" href="images/icon.png">
+<link rel="stylesheet" href="css/style.css">
+
+<script type="module"
+src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+</script>
+
+</head>
+
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<nav class="nav">
+
+<div class="nav-container">
+
+<div class="logo">
+BOC
+</div>
+
+<div class="nav-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#studio">Studio</a>
+<a href="#contact">Contact</a>
+</div>
+
+</div>
+
+</nav>
+
+
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+<model-viewer
+class="hero-model"
+src="3d/idkkkkkxx.glb"
+camera-controls
+auto-rotate
+rotation-per-second="8deg"
+shadow-intensity="1"
+camera-orbit="0deg 75deg 2.2m"
+environment-image="neutral"
+exposure="1.1">
+</model-viewer>
+
+
+<div class="hero-content">
+
+<h1>Born Out of Curiosity</h1>
+
+<p>3D experiments • materials • motion</p>
+
+<a href="#studio" class="hero-btn" onclick="startMusic()">
+Explore Studio
+</a>
+
+</div>
+
+<div class="scroll-indicator"></div>
+
+</section>
+
+
+
+<!-- STUDIO -->
+
+<section id="studio" class="studio">
+
+<h2>Experimental Studio</h2>
+
+<div class="gallery">
+
+<div class="gallery-item">
+<img src="images/icon.png">
+</div>
+
+<div class="gallery-item">
+<img src="images/icon.png">
+</div>
+
+<div class="gallery-item">
+<img src="images/icon.png">
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<p>© 2025 Born Out of Curiosity</p>
+
+</footer>
+
+
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="bg-music" loop>
+<source src="music/background.mp3" type="audio/mpeg">
+</audio>
+
+
+
+<!-- MUSIC SCRIPT -->
+
+<script>
+
+function startMusic(){
+
+const music = document.getElementById("bg-music")
+
+music.volume = 0
+music.play()
+
+let fade = setInterval(() => {
+
+if(music.volume < 0.5){
+music.volume += 0.05
+}else{
+clearInterval(fade)
+}
+
+},200)
+
+}
+
+</script>
+
+
+</body>
+</html>
+```
